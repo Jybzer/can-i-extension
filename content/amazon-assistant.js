@@ -9,10 +9,10 @@ const TAG_FR = "jybze-21";
 const TAG_US = "jybze-20";
 
 const SITES = {
+  hub: "https://can-i.jybzer.workers.dev",
   selfHost: "https://can-i-self-host.jybzer.workers.dev",
   llm: "https://can-i-run-llm.jybzer.workers.dev",
   print3d: "https://can-i-3d-print.jybzer.workers.dev",
-  switchEu: "https://switch-to-eu.jybzer.workers.dev",
 };
 
 function isAmazonProductPage(pathname) {
