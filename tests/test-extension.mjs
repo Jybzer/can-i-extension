@@ -25,15 +25,33 @@ function readPngSize(relPath) {
   };
 }
 
-for (const size of [16, 48, 128]) {
+for (const size of [16, 32, 48, 128]) {
   const rel = manifest.icons[String(size)];
   assert.ok(rel, `Missing icon ${size}`);
   const dim = readPngSize(rel);
   assert.deepEqual(dim, { width: size, height: size }, `${rel} must be ${size}x${size}`);
 }
 
-const shotDim = readPngSize("store-assets/screenshot-1280x800.png");
-assert.deepEqual(shotDim, { width: 1280, height: 800 }, "Store screenshot must be 1280x800");
+assert.deepEqual(
+  readPngSize("store-assets/edge-logo-300x300.png"),
+  { width: 300, height: 300 },
+  "Edge Store logo must be 300x300"
+);
+assert.deepEqual(
+  readPngSize("store-assets/screenshot-1-amazon-1280x800.png"),
+  { width: 1280, height: 800 },
+  "Store screenshot 1 must be 1280x800"
+);
+assert.deepEqual(
+  readPngSize("store-assets/screenshot-2-popup-1280x800.png"),
+  { width: 1280, height: 800 },
+  "Store screenshot 2 must be 1280x800"
+);
+assert.deepEqual(
+  readPngSize("store-assets/promo-tile-440x280.png"),
+  { width: 440, height: 280 },
+  "Promo tile must be 440x280"
+);
 
 // Verify MV3 CSP safety (zero inline scripts/handlers, zero eval/innerHTML)
 const popupHtml = fs.readFileSync(path.join(root, "popup/popup.html"), "utf8");

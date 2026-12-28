@@ -1,10 +1,14 @@
 {
   "manifest_version": 3,
   "name": "Can I ? — Compatibilité Mini-PC, IA & 3D",
-  "version": "1.0.0",
+  "short_name": "Can I ?",
+  "version": "1.0.1",
+  "author": "Can I ? Hardware Labs",
+  "homepage_url": "https://can-i.jybzer.workers.dev/",
   "description": "Affiche sur Amazon si un Mini-PC, NAS, GPU ou filament 3D est compatible avec vos usages (Cloud maison, IA privée, impression 3D).",
   "icons": {
     "16": "icons/icon-16.png",
+    "32": "icons/icon-32.png",
     "48": "icons/icon-48.png",
     "128": "icons/icon-128.png"
   },
@@ -13,6 +17,7 @@
     "default_popup": "popup/popup.html",
     "default_icon": {
       "16": "icons/icon-16.png",
+      "32": "icons/icon-32.png",
       "48": "icons/icon-48.png",
       "128": "icons/icon-128.png"
     }
