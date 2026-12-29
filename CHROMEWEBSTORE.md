@@ -1,6 +1,6 @@
-# Microsoft Edge Add-ons & Chrome Web Store Listing — Can I ? — Compatibilité Mini-PC, IA & 3D
+# Microsoft Edge Add-ons, Mozilla Firefox Add-ons & Chrome Web Store Listing — Can I ? — Compatibilité Mini-PC, IA & 3D
 
-> Last Updated: 2026-12-28
+> Last Updated: 2026-12-29
 
 ## Store Listing
 
@@ -99,5 +99,6 @@ https://can-i.jybzer.workers.dev/privacy
 
 | Version | Date | Changes | Status |
 |---------|------|---------|--------|
-| 1.0.1 | 2026-12-28 | Added 300×300 Edge Store logo, 32×32 toolbar icon, 2 high-DPI 1280×800 screenshots, 440×280 promo tile, and dedicated `/privacy` URL on `can-i.jybzer.workers.dev`. | Ready |
+| 1.0.2 (Firefox AMO) | 2026-12-29 | Dedicated Mozilla Firefox Add-ons (AMO) Manifest V3 package (`dist/can-i-extension-firefox-v1.0.2.zip`) with mandatory `browser_specific_settings.gecko.id`, `strict_min_version: "140.0"`, and `data_collection_permissions: { "required": ["none"] }`. | Ready |
+| 1.0.1 (Edge / Chrome) | 2026-12-28 | Added 300×300 Edge Store logo, 32×32 toolbar icon, 2 high-DPI 1280×800 screenshots, 440×280 promo tile, and dedicated `/privacy` URL on `can-i.jybzer.workers.dev`. | In Review (Edge) |
 | 1.0.0 | 2026-12-27 | Initial release supporting Mini-PCs, NAS boxes, GPUs/Macs, and 3D printing spools on Amazon FR & US. | Archived |

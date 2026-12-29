@@ -1,6 +1,6 @@
-# Can I ? — Extension Chrome & Edge (Manifest V3)
+# Can I ? — Extension Chrome, Edge & Firefox (Manifest V3)
 
-[![Can I ? Hub](https://can-i.jybzer.workers.dev/api/badge.svg?lab=home&tier=info&label=Can+I+%3F+Hub&status=3+Free+Labs)](https://can-i.jybzer.workers.dev)
+[![Can I ? Hub](https://can-i.jybzer.workers.dev/api/badge.svg?lab=home&tier=info&label=Can+I+%3F+Hub&status=5+Free+Labs)](https://can-i.jybzer.workers.dev)
 [![Can I Run This LLM?](https://can-i.jybzer.workers.dev/api/badge.svg?lab=llm&tier=ok&label=Can+I+Run+This+LLM%3F&status=2540%2B+GPU+Configs)](https://can-i-run-llm.jybzer.workers.dev)
 [![Can-I-3D-Print](https://can-i.jybzer.workers.dev/api/badge.svg?lab=3d&tier=ok&label=Can-I-3D-Print&status=530%2B+3D+Profiles)](https://can-i-3d-print.jybzer.workers.dev)
 [![Can-I-Self-Host](https://can-i.jybzer.workers.dev/api/badge.svg?lab=home&tier=ok&label=Can-I-Self-Host&status=560%2B+Mini-PC+%26+NAS)](https://can-i-self-host.jybzer.workers.dev)
@@ -15,17 +15,17 @@ Assistant léger et 100 % local qui affiche directement sur les fiches produits 
 
 | Outil / Web Lab | Usage immédiat (0 inscription) | Terminal CLI (`npm`) |
 | :--- | :--- | :--- |
-| **[Can I ? — Portail Universel](https://can-i.jybzer.workers.dev)** | Moteur de recherche unifié de compatibilité matérielle (IA locale, Impression 3D, Serveur Maison) | — |
+| **[Can I ? — Portail Universel](https://can-i.jybzer.workers.dev)** | Moteur de recherche unifié de compatibilité matérielle & conformité (5 laboratoires gratuits) | — |
 | **[Can I Run This LLM?](https://can-i-run-llm.jybzer.workers.dev)** | Vérificateur VRAM & vitesse réelle (`tok/s`) pour faire tourner DeepSeek, Llama, Qwen ou Mistral sur GPU NVIDIA/AMD et Mac Apple Silicon | `npx can-i-run-this-llm` |
 | **[Can-I-3D-Print](https://can-i-3d-print.jybzer.workers.dev)** | Réglages buses, températures, séchage et compatibilité AMS/CFS pour 530+ combinaisons Imprimantes 3D × Filaments | `npx can-i-3d-print` |
 | **[Can-I-Self-Host](https://can-i-self-host.jybzer.workers.dev)** | Compatibilité RAM, transcodage matériel et consommation électrique pour auto-héberger Immich, Jellyfin, Nextcloud ou Home Assistant | `npx can-i-self-host` |
+| **[CyberActCheck](https://cyberactcheck.jybzer.workers.dev)** | Simulateur européen Cyber Resilience Act (CRA / ENISA Sept. 2026 & Déc. 2027) — SaaS, App Mobile, IoT, SDK & Open Source | `npx cyberactcheck` |
+| **[FacturCheck](https://switch-to-eu.jybzer.workers.dev)** | Vérificateur Facturation Électronique 2026 (Factur-X / PDP) & Souveraineté Cloud RGPD | — |
 
-## Tester ou installer en 30 secondes sur votre PC (Chrome, Brave ou Edge)
+## Packages Prêts à Installer (Chrome, Edge, Brave & Firefox)
 
-1. Téléchargez et décompressez le fichier [`dist/can-i-extension-v1.0.1.zip`](dist/can-i-extension-v1.0.1.zip) dans un dossier sur votre ordinateur (ou utilisez directement ce dossier).
-2. Ouvrez `chrome://extensions` (sur Chrome) ou `edge://extensions` (sur Edge).
-3. Activez le bouton **Mode développeur** en haut à droite, puis cliquez sur **Charger l'extension non empaquetée** et sélectionnez le dossier décompressé.
-4. Rendez-vous sur n'importe quelle fiche Amazon d'un Mini-PC N100, d'un NAS Synology, d'une carte RTX ou d'une bobine PLA/PETG : l'encart conseil **Can I ?** apparaît automatiquement sous le prix !
+- **Chrome / Microsoft Edge / Brave (`v1.0.1`)** : [`dist/can-i-extension-v1.0.1.zip`](dist/can-i-extension-v1.0.1.zip) — ouvrez `chrome://extensions` ou `edge://extensions`, activez le **Mode développeur**, puis chargez le dossier décompressé.
+- **Mozilla Firefox (`v1.0.2` — conforme AMO 2026 `gecko.data_collection_permissions`)** : [`dist/can-i-extension-firefox-v1.0.2.zip`](dist/can-i-extension-firefox-v1.0.2.zip) — prêt pour `addons.mozilla.org` ou test via `about:debugging#/runtime/this-firefox`.
 
 ## Confidentialité & Sécurité
 

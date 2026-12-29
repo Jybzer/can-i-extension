@@ -82,4 +82,19 @@ assert.ok(spoolFr && spoolFr.packHref === "https://buy.stripe.com/fZucMZgqi2ltbi
 
 assert.equal(detectProductInsight("Machine à café expresso broyeur grain", true), null);
 
-console.log("✅ All Manifest V3, PNG icon dimensions, CSP safety & 4-niche affiliate routing checks passed!");
+// Verify Firefox AMO MV3 package if built
+const ffZip = path.join(root, "dist/can-i-extension-firefox-v1.0.2.zip");
+if (fs.existsSync(ffZip)) {
+  const { execFileSync } = require("node:child_process");
+  const listing = execFileSync("unzip", ["-Z1", ffZip], { encoding: "utf8" }).trim().split("\n");
+  assert.ok(listing.includes("manifest.json"), "Firefox ZIP must include manifest.json at root");
+  assert.ok(!listing.some((entry) => entry.startsWith("store-assets") || entry.startsWith("tests") || entry.startsWith(".git")), "Firefox ZIP must not include dev or store-assets files");
+  const ffManifestRaw = execFileSync("unzip", ["-p", ffZip, "manifest.json"], { encoding: "utf8" });
+  const ffManifest = JSON.parse(ffManifestRaw);
+  assert.equal(ffManifest.version, "1.0.2");
+  assert.equal(ffManifest.browser_specific_settings?.gecko?.id, "cani-assistant@jybzer.workers.dev");
+  assert.equal(ffManifest.browser_specific_settings?.gecko?.strict_min_version, "140.0");
+  assert.deepEqual(ffManifest.browser_specific_settings?.gecko?.data_collection_permissions, { required: ["none"] });
+}
+
+console.log("✅ All Manifest V3, Firefox AMO v1.0.2 ZIP, PNG icon dimensions, CSP safety & 4-niche affiliate routing checks passed!");
