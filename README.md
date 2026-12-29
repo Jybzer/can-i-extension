@@ -15,12 +15,12 @@ Assistant léger et 100 % local qui affiche directement sur les fiches produits 
 
 | Outil / Web Lab | Usage immédiat (0 inscription) | Terminal CLI (`npm`) |
 | :--- | :--- | :--- |
-| **[Can I ? — Portail Universel](https://can-i.jybzer.workers.dev)** | Moteur de recherche unifié de compatibilité matérielle & conformité (5 laboratoires gratuits) | — |
+| **[Can I ? — Portail Universel](https://can-i.jybzer.workers.dev)** | Moteur de recherche unifié de compatibilité matérielle & conformité (5 laboratoires gratuits) | `npx can-i-tools` |
 | **[Can I Run This LLM?](https://can-i-run-llm.jybzer.workers.dev)** | Vérificateur VRAM & vitesse réelle (`tok/s`) pour faire tourner DeepSeek, Llama, Qwen ou Mistral sur GPU NVIDIA/AMD et Mac Apple Silicon | `npx can-i-run-this-llm` |
-| **[Can-I-3D-Print](https://can-i-3d-print.jybzer.workers.dev)** | Réglages buses, températures, séchage et compatibilité AMS/CFS pour 530+ combinaisons Imprimantes 3D × Filaments | `npx can-i-3d-print` |
+| **[Can-I-3D-Print](https://can-i-3d-print.jybzer.workers.dev)** | Réglages buses, températures, séchage et compatibilité AMS/CFS pour 930+ combinaisons Imprimantes 3D × Filaments | `npx can-i-3d-print` |
 | **[Can-I-Self-Host](https://can-i-self-host.jybzer.workers.dev)** | Compatibilité RAM, transcodage matériel et consommation électrique pour auto-héberger Immich, Jellyfin, Nextcloud ou Home Assistant | `npx can-i-self-host` |
 | **[CyberActCheck](https://cyberactcheck.jybzer.workers.dev)** | Simulateur européen Cyber Resilience Act (CRA / ENISA Sept. 2026 & Déc. 2027) — SaaS, App Mobile, IoT, SDK & Open Source | `npx cyberactcheck` |
-| **[FacturCheck](https://switch-to-eu.jybzer.workers.dev)** | Vérificateur Facturation Électronique 2026 (Factur-X / PDP) & Souveraineté Cloud RGPD | — |
+| **[FacturCheck](https://facturcheck.jybzer.workers.dev)** | Vérificateur Facturation Électronique 2026 (Factur-X / 216+ PDP DGFiP) & Souveraineté Cloud RGPD | `npx facturcheck` |
 
 ## Packages Prêts à Installer (Chrome, Edge, Brave & Firefox)
 
